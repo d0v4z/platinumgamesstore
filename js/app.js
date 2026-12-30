@@ -27,10 +27,10 @@
   function find(q, f) {
     var W = nz(q).split(' ').filter(Boolean).map(function (w) { for (var i = 0; i < AL.length; i++) if (AL[i][0].test(w)) { var m = w.match(/^gta(\w+)$/), r = w.match(/^rdr(\d)$/); return (m || r ? AL[i][1] + ' ' + (m ? ({ 5: 'v', 4: 'iv', 6: 'vi' }[m[1]] || m[1]) : r[1]) : w.replace(AL[i][0], AL[i][1])).split(' '); } return [w]; });
     W = [].concat.apply([], W); if (/^grand theft auto [456]\b/.test(W.join(' '))) W[3] = { 5: 'v', 4: 'iv', 6: 'vi' }[W[3]];
-    return L.filter(function (o) { return (!f || f(o)) && W.every(function (w) { return o.z.indexOf(w.length < 3 ? ' ' + w + (/^\d+$|^[ivx]+$/.test(w) ? ' ' : '') : w) > -1; }); });
+    return L.filter(function (o) { return (!f || f(o)) && W.every(function (w) { return o.z.indexOf(w.length < 3 ? ' ' + w + (/^\d+$|^[ivx]+$/.test(w) ? ' ' : '') : w) > -1 || w.length > 5 && o.z.replace(/ /g, '').indexOf(w) > -1; }); });
   }
 
-  var bx = function (o) { return o.k === 'game' || o.k === 'coll' ? '' : ' bx'; }, bad = ' onerror="PG.bad(this)"';
+  var bx = function (o) { return o.k === 'game' ? '' : ' bx'; }, bad = ' onerror="PG.bad(this)"';
   PG.bad = function (i) { var c = i.closest('.im'); if (c) c.classList.add('nop'); i.remove(); };
   var pr = function (o) { return o.so ? tr('Sold out', 'خلصت') : o.price ? usd(o.price) : tr('Ask', 'اسأل'); };
   function card(o, i, c, lazy) { return '<article class="gc' + (o.so ? ' so' : '') + (c || '') + '" data-id="' + esc(o.id) + '" style="--i:' + (i || 0) + '"><button type="button" class="im' + bx(o) + (o.img ? '' : ' nop') + '" data-o="' + esc(o.id) + '" aria-label="' + esc(o.n + ', ' + (PL[o.p] || kn(o.k))) + '">' + (o.img ? '<img src="' + esc(o.img) + '" alt=""' + (lazy ? ' loading="lazy"' : '') + bad + '>' : '') + (o.p ? '<span class="pf">' + PN[o.p] + '</span>' : '') + '</button><span class="tn">' + esc(o.n) + '</span>' + (o.so || !o.price ? '<a class="ad" target="_blank" rel="noopener" href="' + esc(ask(o)) + '"><span>' + (o.so ? tr('Sold out', 'خلصت') : '') + '</span><span>' + tr('Ask', 'اسأل') + '</span></a>' : '<button type="button" class="ad" data-add="' + esc(o.id) + '"><span>' + (o.was ? '<s>' + usd(o.was) + '</s> ' : '') + usd(o.price) + '</span><span>' + tr('Add', 'زيد') + '</span></button>') + '</article>'; }
@@ -88,7 +88,7 @@
   function menu() { $$('[data-cats]').forEach(function (e) { e.innerHTML = CT.map(function (c) { var n = ccount(c); return '<a href="' + R + c.s + '/"' + (H.dataset.c === c.s ? ' aria-current="page"' : '') + '><span>' + esc(cname(c)) + '</span><small>' + (n || '') + '</small></a>'; }).join(''); }); }
   function home() {
     if (!$('#ty')) return; var g = L.filter(function (o) { return o.k === 'game'; }).length; $$('[data-ng]').forEach(function (e) { e.textContent = (Math.floor(g / 50) * 50).toLocaleString('en-US'); });
-    $('#ty').innerHTML = CT.map(function (c) { var n = ccount(c), o = M[c.pic] && M[c.pic].img ? M[c.pic] : L.find(function (o) { return inC(c, o) && o.img && o.k !== 'game'; }); return '<a class="ck" href="' + c.s + '/"><span class="ci">' + (o ? '<img src="' + esc(o.img) + '" alt="" loading="lazy"' + bad + '>' : '') + '</span><b>' + esc(cname(c)) + '</b><small>' + (n ? tr(n + ' items', n + ' غرض') : tr('Ask us', 'اسألنا')) + '</small></a>'; }).join('');
+    $('#ty').innerHTML = CT.map(function (c) { var n = ccount(c), o = M[c.pic] && M[c.pic].img ? M[c.pic] : L.find(function (o) { return inC(c, o) && o.img && o.k !== 'game'; }); return '<a class="ck" href="' + c.s + '/"><span class="ci">' + (o || !n ? '<img src="' + esc(o ? o.img : PG.photos + 'cat-' + c.s + '.webp') + '" alt="" loading="lazy"' + bad + '>' : '') + '</span><b>' + esc(cname(c)) + '</b><small>' + (n ? tr(n + ' items', n + ' غرض') : tr('Ask us', 'اسألنا')) + '</small></a>'; }).join('');
     $('#cl').innerHTML = L.filter(function (o) { return o.k === 'console'; }).sort(function (a, b) { return !!a.so - !!b.so || b.price - a.price; }).slice(0, 9).map(function (o) { return row(o); }).join('');
   }
 
