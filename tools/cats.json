@@ -1,0 +1,209 @@
+[
+{
+"s": "ps5",
+"en": "PlayStation 5",
+"ar": "بلايستيشن 5",
+"pic": "ps5-playstation-5-slim-disk-edition",
+"title": "PlayStation 5 in Beirut, Lebanon, Platinum Games",
+"desc": "PS5 games, consoles and controllers with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"p": "ps5"
+},
+{
+"s": "ps4",
+"en": "PlayStation 4",
+"ar": "بلايستيشن 4",
+"pic": "ps4-dualshock-4-black-wireless-controller",
+"title": "PlayStation 4 in Beirut, Lebanon, Platinum Games",
+"desc": "PS4 games and controllers with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"p": "ps4"
+},
+{
+"s": "switch",
+"en": "Nintendo Switch",
+"ar": "نينتندو سويتش",
+"pic": "sw-super-mario-bros-wonder",
+"title": "Nintendo Switch in Beirut, Lebanon, Platinum Games",
+"desc": "Nintendo Switch games with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"p": "sw"
+},
+{
+"s": "switch-2",
+"en": "Nintendo Switch 2",
+"ar": "نينتندو سويتش 2",
+"pic": "sw2-mario-kart-world",
+"title": "Nintendo Switch 2 in Beirut, Lebanon, Platinum Games",
+"desc": "Nintendo Switch 2 games with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"p": "sw2"
+},
+{
+"s": "xbox",
+"en": "Xbox",
+"ar": "إكس بوكس",
+"pic": "xb-xbox-series-x-1tb-console",
+"title": "Xbox in Beirut, Lebanon, Platinum Games",
+"desc": "Xbox consoles, controllers and accessories with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"p": "xb"
+},
+{
+"s": "oculus",
+"en": "Oculus Quest",
+"ar": "أوكولوس كويست",
+"pic": "",
+"title": "Oculus Quest in Beirut, Lebanon, Platinum Games",
+"desc": "Oculus Quest headsets and accessories with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"quest"
+]
+},
+{
+"s": "steam-deck",
+"en": "Steam Deck",
+"ar": "ستيم ديك",
+"pic": "",
+"title": "Steam Deck in Beirut, Lebanon, Platinum Games",
+"desc": "Steam Deck accessories with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"deck"
+]
+},
+{
+"s": "gaming",
+"en": "Gaming Section",
+"ar": "قسم الغيمنغ",
+"pic": "",
+"title": "Gaming Section in Beirut, Lebanon, Platinum Games",
+"desc": "Gaming headsets, keyboards, mice, chairs and screens with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"headset",
+"keyboard",
+"mouse",
+"pad",
+"chair",
+"stream",
+"screen",
+"controller",
+"acc"
+]
+},
+{
+"s": "steering-wheels",
+"en": "Steering Wheels and Gears",
+"ar": "دركسيونات وغيارات",
+"pic": "",
+"title": "Steering Wheels and Gears in Beirut, Lebanon, Platinum Games",
+"desc": "Racing wheels, shifters and pedals with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"wheel"
+]
+},
+{
+"s": "ups-power-banks",
+"en": "UPS and Power Banks",
+"ar": "UPS وباور بانك",
+"pic": "",
+"title": "UPS and Power Banks in Beirut, Lebanon, Platinum Games",
+"desc": "UPS and power banks with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"ups"
+]
+},
+{
+"s": "tv-boxes",
+"en": "Chromecast, Mi TV Box and Fire Stick",
+"ar": "كروم كاست، Mi TV Box وFire Stick",
+"pic": "",
+"title": "Chromecast, Mi TV Box and Fire Stick in Beirut, Lebanon, Platinum Games",
+"desc": "Chromecast, Mi TV Box and Fire Stick with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"tv"
+]
+},
+{
+"s": "routers",
+"en": "TP-Link Routers",
+"ar": "راوترات TP-Link",
+"pic": "",
+"title": "TP-Link Routers in Beirut, Lebanon, Platinum Games",
+"desc": "TP-Link routers and mesh Wi-Fi with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"router"
+]
+},
+{
+"s": "earbuds-watches",
+"en": "Earbuds and Smart Watches",
+"ar": "سمّاعات وساعات ذكية",
+"pic": "",
+"title": "Earbuds and Smart Watches in Beirut, Lebanon, Platinum Games",
+"desc": "Earbuds and smart watches with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"wear"
+]
+},
+{
+"s": "govee",
+"en": "Govee Lighting and More",
+"ar": "إضاءة Govee وأكتر",
+"pic": "",
+"title": "Govee Lighting and More in Beirut, Lebanon, Platinum Games",
+"desc": "Govee lights with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"govee"
+]
+},
+{
+"s": "electronics",
+"en": "Electronics and More",
+"ar": "إلكترونيات وأكتر",
+"pic": "",
+"title": "Electronics and More in Beirut, Lebanon, Platinum Games",
+"desc": "Monitors, capture cards, microphones and cameras with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"elec"
+]
+},
+{
+"s": "icon-lights",
+"en": "Icon Lights",
+"ar": "لمبات Icon",
+"pic": "",
+"title": "Icon Lights in Beirut, Lebanon, Platinum Games",
+"desc": "PlayStation, Xbox and Nintendo icon lights with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"icon"
+]
+},
+{
+"s": "collectors",
+"en": "Collector’s Section",
+"ar": "قسم المجموعات",
+"pic": "",
+"title": "Collector’s Section in Beirut, Lebanon, Platinum Games",
+"desc": "Collector’s editions with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"coll"
+]
+},
+{
+"s": "storage",
+"en": "Memory Cards, USB, SSD and Hard Disks",
+"ar": "ذاكرة، USB، SSD وهارد",
+"pic": "",
+"title": "Memory Cards, USB, SSD and Hard Disks in Beirut, Lebanon, Platinum Games",
+"desc": "SSDs, memory cards, USB sticks and hard disks with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"mem"
+]
+},
+{
+"s": "speakers",
+"en": "Speakers",
+"ar": "سبيكرات",
+"pic": "",
+"title": "Speakers in Beirut, Lebanon, Platinum Games",
+"desc": "Speakers and soundbars with prices in dollars at Platinum Games, Beirut. Order on WhatsApp, delivery across Lebanon.",
+"k": [
+"spk"
+]
+}
+]
