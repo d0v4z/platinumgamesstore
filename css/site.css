@@ -82,3 +82,4 @@ dialog{border:0;padding:0;color:inherit;background:#fff;margin:auto;width:min(86
 .open .cv{visibility:visible;animation:cvh 1ms .6s both}@keyframes cvh{to{visibility:hidden}}.open .cv i{animation:c1 .46s .06s cubic-bezier(.6,0,.2,1) both}.open .cv i:nth-child(2){animation-name:c2}@keyframes c1{from{transform:none}to{transform:translateY(-100%)}}@keyframes c2{from{transform:none}to{transform:translateY(100%)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.cv{display:none}}
 html:is([data-c=ps5],[data-c=ps4],[data-c=switch],[data-c=switch-2],[data-c=xbox]) #wall .pf{display:none}
+.bg .gc .ad{background:#fff}
